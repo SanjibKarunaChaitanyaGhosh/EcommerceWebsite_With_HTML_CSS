@@ -7,7 +7,9 @@ body{
 }
 
 :root {
-  --primary-color: #088178 /* global scope */
+  --primary-color: #088178 ;/* global scope */
+  --fe-btn:#ffe044;
+  --icon-color:rgb(243,181,25);
 }
 
 /* Header */
@@ -102,7 +104,13 @@ body{
 }
 
 /* feature section */
-
+#feature{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+}
 .section-p1{
     padding: 40px 80px;
 }
@@ -111,5 +119,137 @@ body{
     width: 100%;       /* Makes the image responsive to the box width */
     max-width: 250px;  /* Caps the maximum width */
     height: auto;      /* Maintains the image's aspect ratio so it doesn't stretch */
-    border: 2px solid red;
+    /* border: 2px solid red; */
+    object-fit: contain;/* Ensures the whole icon fits without being cut off or stretched */
+}
+
+.fe-box{
+    /* border: 2px solid red; */
+    width: 180px;
+    text-align: center;
+    padding: 20px 15px;
+    box-shadow: 0px 5px 25px rgba(0,0,0,0.3);
+    border-radius: 10px;
+    transition: 0.3s ease;
+}
+
+.fe-box:hover{
+    width: 220px;
+    box-shadow: 5px 15px 25px rgba(0,0,0,0.5);
+    transform: translate(0px,-20px);
+    font-size: 2rem;
+}
+
+.fe-box h4{
+    display: inline;
+    padding: 10px 10px;
+    line-height: 1;
+    border-radius: 8px;
+    color:var(--primary-color);
+    background-color:var(--fe-btn);
+}
+
+#feature .fe-box:nth-child(1) h4:hover{
+    background-color: rgb(0, 112, 6);
+    color: white;
+}
+#feature .fe-box:nth-child(2) h4:hover{
+    background-color: rgba(50, 3, 1, 0.622);
+    color: white;
+}
+#feature .fe-box:nth-child(3) h4:hover{
+    background-color: rgb(74, 68, 0);
+    color: white;
+}
+#feature .fe-box:nth-child(4) h4:hover{
+    background-color: rgb(0, 87, 81);
+    color: white;
+}
+#feature .fe-box:nth-child(5) h4:hover{
+    background-color: rgb(152, 0, 179);
+    color: white;
+}
+#feature .fe-box:nth-child(6) h4:hover{
+    background-color: rgb(9, 0, 9);
+    color: white;
+}
+
+/* Products */
+
+.productHeading{
+    text-align: center;
+    font-size: 2rem;
+    /* border: 2px solid red; */
+    padding: 10px 0px;
+}
+
+#product1 .pro-container .pro img{
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+    border-radius: 10px;
+}
+
+.pro-container{
+    padding: 10px 0px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.pro{
+    width:18%;
+    min-width: 300px;
+    height: auto;
+    border-radius: 10px;
+    text-align: center;
+    padding:5px 5px;
+    box-shadow: 5px 15px 25px rgba(0,0,0,0.3);
+    transition: 0.3s ease;
+    position:relative;
+}
+.pro:hover{
+    cursor: pointer;
+    transform: translate(0px,-10px);
+    box-shadow: 5px 15px 45px rgba(0,0,0,0.5);
+}
+
+#product1 .pro-container .pro .des {
+    display: flex;
+    align-items: start;
+    flex-direction: column;
+    /* background-color: #ffe044; */
+    font-size: 1.5rem;
+    gap: 5px;
+    padding: 5px 0px;
+}
+
+#product1 .pro-container .pro .des span{
+    color: var(--primary-color);
+    font-size: 1.5rem;
+}
+
+#product1 .pro .des i{
+    font-size: 1.5rem;
+    color: var(--icon-color);
+}
+
+#product1 .pro .cart{
+    width: 40px;
+    height: 40px;
+    line-height: 40px;
+    border-radius: 50px;
+    font-weight: 500;
+    border: 1px solid #cce7d0;
+    background-color: #d2faf8;
+    color: var(--primary-color);
+    padding: 10px;
+    font-size: 2rem;
+    position: absolute;
+    bottom: 20px;
+    z-index: 999;
+    right: 15px;
 }
