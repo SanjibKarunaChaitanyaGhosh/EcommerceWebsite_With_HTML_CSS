@@ -6,9 +6,12 @@ body{
     width: 100%;
 }
 
+:root {
+  --primary-color: #088178 /* global scope */
+}
+
 /* Header */
 .logo{
-    border: 2px solid black;
     width:200px;
     height: 100px;
 }
@@ -17,9 +20,13 @@ body{
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding: 20px 80px;
-    background: #E3E6F3;
-    box-shadow: 0 5px 15px rgba(red,green,blue,0.06);
+    padding:0px 80px;
+    background: #ffffff;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.06);
+    position: sticky;
+    top: 0px;
+    left: 0;
+    z-index: 999;
 }
 
 #navbar{
@@ -56,4 +63,53 @@ body{
     position: absolute;
     bottom: -4px;
     left: 20px;
+}
+
+/* Hero section Home Page */
+
+#hero{
+    background-image: url('img/HERO-Photoroom.png');
+    height: 90vh;
+    background-size: cover;
+    background-position: top 20% right 0%;
+    padding: 0 80px;
+    font-size: 2rem;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#hero h4{
+    padding-bottom: 15px;
+}
+#hero h1{
+    color: #088178;
+}
+
+#hero button{
+    background-image: url(img/buttonBackground.png);
+    background-color: transparent;
+    color: var(--primary-color);
+    /* border: 2px solid red ; */
+    border:none;
+    background-size: cover;
+    padding: 60px 80px;
+    background-repeat: no-repeat;
+    font-weight: 700;
+    font-size: 28px;
+}
+
+/* feature section */
+
+.section-p1{
+    padding: 40px 80px;
+}
+
+#feature .fe-box img {
+    width: 100%;       /* Makes the image responsive to the box width */
+    max-width: 250px;  /* Caps the maximum width */
+    height: auto;      /* Maintains the image's aspect ratio so it doesn't stretch */
+    border: 2px solid red;
 }
